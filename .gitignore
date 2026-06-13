@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+Backend/node_modules
+Frontend/node_modules
+
+# Build files
+dist
+Frontend/dist
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# VS Code
+.vscode
+
+# OS files
+.DS_Store
+
+node_modules
+Backend/node_modules
+Frontend/node_modules
+
+dist
+Frontend/dist
+
+.env
+*.log
