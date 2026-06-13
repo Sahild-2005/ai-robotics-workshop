@@ -37,7 +37,7 @@ function RegistrationForm() {
       setMessage("");
 
       const response = await axios.post(
-        "http://localhost:5000/api/enquiry",
+        "https://ai-robotics-workshop-674d.onrender.com/api/enquiry",
         {
           name,
           email,
